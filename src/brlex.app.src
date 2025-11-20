@@ -1,0 +1,13 @@
+{application, brlex,
+ [{description, "Bromine Lex"},
+  {vsn, "0.0.1"},
+  {registered, []},
+  {applications,
+   [kernel,
+    stdlib
+   ]},
+  {included_applications, []},
+  {env,[]},
+  {modules, []},
+  {licenses, ["AGPL-3.0-only"]}
+ ]}.
